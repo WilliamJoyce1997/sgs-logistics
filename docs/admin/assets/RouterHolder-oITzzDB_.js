@@ -1,1 +1,0 @@
-import{H as o,y as r,o as t,c as n}from"./index-CllbD80a.js";const p=o({name:"RouterHolder",__name:"RouterHolder",setup(a){return(c,s)=>{const e=r("router-view");return t(),n(e)}}});export{p as default};

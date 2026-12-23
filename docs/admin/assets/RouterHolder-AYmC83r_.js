@@ -1,0 +1,1 @@
+import{I as o,z as r,o as t,c as n}from"./index-DfVEFDqr.js";const p=o({name:"RouterHolder",__name:"RouterHolder",setup(a){return(c,s)=>{const e=r("router-view");return t(),n(e)}}});export{p as default};

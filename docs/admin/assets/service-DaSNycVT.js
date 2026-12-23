@@ -1,1 +1,0 @@
-import{_ as e}from"./MegaEditor.vue_vue_type_script_setup_true_lang-DZ9sfNcI.js";import{H as o,o as t,c as r}from"./index-CllbD80a.js";import"./portal-Dd10dacb.js";const i=o({__name:"index",setup(c){return(s,a)=>(t(),r(e,{scope:"service",title:"我们的服务"}))}});export{i as default};
