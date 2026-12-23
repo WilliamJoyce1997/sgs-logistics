@@ -1,0 +1,1 @@
+import{_ as e}from"./ArticleManager.vue_vue_type_script_setup_true_lang-DAXHb51C.js";import{H as o,o as n,c as r}from"./index-CllbD80a.js";import"./RichEditor-OSBaNm61.js";import"./system-98XeyxTW.js";import"./content-CCtocoP4.js";const f=o({__name:"index",setup(t){return(a,c)=>(n(),r(e,{channel:"news",label:"新闻"}))}});export{f as default};
