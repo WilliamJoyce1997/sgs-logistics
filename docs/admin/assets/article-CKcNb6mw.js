@@ -1,1 +1,0 @@
-import{_ as e}from"./ArticleManager.vue_vue_type_script_setup_true_lang-BhutiDG1.js";import{I as o,o as r,c as t}from"./index-DfVEFDqr.js";import"./RichEditor-CU1Ck8-8.js";import"./system-B3tB4xH8.js";import"./content-9VWbc1As.js";const l=o({__name:"index",setup(a){return(n,c)=>(r(),t(e,{channel:"article",label:"技术文章"}))}});export{l as default};

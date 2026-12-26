@@ -1,1 +1,0 @@
-import{_ as e}from"./MegaEditor.vue_vue_type_script_setup_true_lang-B93Aa-S4.js";import{I as o,o as t,c as r}from"./index-DfVEFDqr.js";import"./portal-GgxCTbXb.js";const i=o({__name:"index",setup(n){return(s,a)=>(t(),r(e,{scope:"industry",title:"行业与产业"}))}});export{i as default};

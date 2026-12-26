@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --el-color-primary: #8a1c24;
+  --el-color-primary-light-3: #b23a41;
+  --el-color-primary-light-5: #c96a70;
+  --el-color-primary-light-7: #e2a9ad;
+  --el-color-primary-light-8: #efd0d2;
+  --el-color-primary-light-9: #fbf5f3;
+  --el-color-primary-dark-2: #6a1219;
+  --el-border-radius-base: 4px;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: #2a2320;
+  background: #f5f2f0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-card {
+  @apply rounded-md bg-white shadow-sm;
+}
+
+.page-card + .page-card {
+  @apply mt-4;
+}
+
+.table-toolbar {
+  @apply mb-4 flex flex-wrap items-center gap-3;
+}
+
+.pagination {
+  @apply mt-4 flex justify-end;
+}
+
+/* 表格操作列内的按钮保持单行，避免宽度临界时折行 */
+.el-table .cell:has(> .el-button) {
+  white-space: nowrap;
+}
+
+.el-table th.el-table__cell {
+  background: #fbf7f6 !important;
+  color: #6b5b55;
+  font-weight: 600;
+}
+
+.el-menu {
+  border-right: none;
+}

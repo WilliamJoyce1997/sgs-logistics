@@ -1,1 +1,0 @@
-import{_ as e}from"./MegaEditor.vue_vue_type_script_setup_true_lang-B93Aa-S4.js";import{I as o,o as r,c as t}from"./index-DfVEFDqr.js";import"./portal-GgxCTbXb.js";const m=o({__name:"index",setup(c){return(s,a)=>(r(),t(e,{scope:"resource",title:"资源中心菜单"}))}});export{m as default};

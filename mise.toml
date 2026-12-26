@@ -1,0 +1,15 @@
+[tools]
+node = "24"
+
+[tasks.install]
+run = "npm run setup"
+
+[tasks.build]
+run = "npm run build"
+
+[tasks.dev]
+run = "npm run dev -- --port 3015 --host 0.0.0.0"
+
+[meoo.deploy]
+mode = "static"
+output = "dist"

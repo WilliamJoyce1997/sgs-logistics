@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+.playwright-cli/
+*.log
+tools/*.png
+sgs-orders-*.json
+Thumbs.db
+.DS_Store
